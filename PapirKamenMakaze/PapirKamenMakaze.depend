@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1789062359 source:d:\programiranje\papirkamenmakaze\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
